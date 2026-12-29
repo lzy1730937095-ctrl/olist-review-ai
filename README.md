@@ -1,3 +1,7 @@
+> **[卢芷彦 · 产品与用户研究作品集](portfolio/)**　｜　[五页 PDF](portfolio/Portfolio.pdf)　｜　[初见](portfolio/chujian/)　｜　[港大漫游 3](portfolio/hku/)　｜　[小游戏试玩](portfolio/README.md#playtest)
+>
+> 本页保留 Olist 电商分析全文。点击上方项目查看实机界面、研究设计与代码。
+
 # Olist 电商差评分析与 AI 分类
 
 > **English summary.** Using 100k+ orders from Olist, a Brazilian e-commerce marketplace, I used SQL to show that late deliveries drive negative reviews: 62.4% of late orders get a 1–2 star review, versus 9.3% of on-time orders. I then designed an 8-category taxonomy for complaint reviews, hand-labelled a 100-review evaluation set (86% inter-annotator agreement), and compared a keyword baseline with an LLM classifier (DeepSeek). For the "not received / late" category, the LLM raised precision from 58.3% to 97.6% at 93.2% recall. Across all 8 categories it reached 93.2% micro-precision and 94.8% micro-recall, matching the gold labels exactly on 89 of 100 reviews.
